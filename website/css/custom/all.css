@@ -1,0 +1,14 @@
+header.backImage .backImage-sub{
+    font-size: 1.5rem;
+    line-height: 1.5rem;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header.backImage .backImage-heading{
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 3rem;
+    margin-bottom: 2rem;
+    font-family:'Times New Roman', Times, serif;
+}
